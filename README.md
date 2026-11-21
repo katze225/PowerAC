@@ -92,9 +92,8 @@ The JAR is written to `build/libs/`.
 
 ## Support & contact
 
-- Discord: https://discord.gg/zewRxfEANC
 - Telegram: [@core2k21](https://t.me/core2k21)
-- Need Minecraft plugins or server setup? Write on Telegram.
+- Discord: `tik_ya`
 
 ## Author
 
