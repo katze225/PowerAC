@@ -14,8 +14,6 @@ A neural-network anti-cheat for Minecraft focused on detecting Aim / KillAura mo
 3. Run `/powerac alerts` to enable detection alerts.
 
 ## Commands & Permissions
-Alias: `/pac`. All permissions default to `op`.
-
 | Command | Description | Permission |
 | :--- | :--- | :--- |
 | `/powerac player <name>` | Player info | `powerac.player` |
@@ -25,7 +23,6 @@ Alias: `/pac`. All permissions default to `op`.
 | `/powerac train ...` | Train the local model | `powerac.train` |
 | `/powerac reload` | Reload config | `powerac.reload` |
 
-`powerac.alerts-on-join` — automatically enable alerts on join.
 
 ## Training
 Collect legit and cheater samples directly on your server:
