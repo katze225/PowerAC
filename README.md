@@ -2,11 +2,15 @@
 
 A neural-network anti-cheat for Minecraft focused on detecting Aim / KillAura modules. Runs fully locally inside the plugin (no external backend or API keys required).
 
+<p align="center">
+  <img src="img/info.gif" width="105%" alt="Clan info">
+</p>
+
 ## Features
 - Local CNN inference on 64-sample camera rotation windows
 - Pre-trained model included (`plugins/PowerAC/rotation.json`)
-- Async model fine-tuning in-game with hot-swap (no restart)
-- Folia support and optional ViaVersion integration
+- Packet-level ESP hiding (armor enchantments, player health, item durability, stack counts)
+- Folia and Paper support (versions 1.16.5–26.4)
 
 ## Installation
 1. Download the JAR from Releases or build it yourself.
