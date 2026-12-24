@@ -1,10 +1,10 @@
 plugins {
-    id("com.gradleup.shadow") version "9.3.1"
+    id("com.gradleup.shadow") version "9.4.3"
     java
 }
 
 group = "me.katze"
-version = "1.0"
+version = "1.1"
 
 base {
     archivesName.set("PowerAC")
@@ -39,11 +39,11 @@ repositories {
 
 dependencies {
     compileOnly("com.destroystokyo.paper:paper-api:1.16.5-R0.1-SNAPSHOT")
-    compileOnly("org.projectlombok:lombok:1.18.36")
-    annotationProcessor("org.projectlombok:lombok:1.18.36")
-    implementation("com.github.retrooper:packetevents-spigot:2.14.0")
+    compileOnly("org.projectlombok:lombok:1.18.48")
+    annotationProcessor("org.projectlombok:lombok:1.18.48")
+    implementation("com.github.retrooper:packetevents-spigot:2.15.1")
     implementation("co.aikar:acf-bukkit:0.5.1-SNAPSHOT")
-    implementation("com.google.code.gson:gson:2.10.1")
+    implementation("com.google.code.gson:gson:2.15.0")
     implementation("org.bstats:bstats-bukkit:3.2.1")
 }
 
