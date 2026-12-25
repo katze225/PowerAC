@@ -79,7 +79,7 @@ public class PowerAC extends JavaPlugin {
 
         getLogger().info("==================================================");
         getLogger().info("PowerAC - local AI anti-cheat");
-        getLogger().info("author: katze225 (@core2k21)");
+        getLogger().info("author: core2k21 (@core2k21)");
         getLogger().info("telegram: https://t.me/core2k21");
         getLogger().info("discord: https://discord.gg/zewRxfEANC");
         getLogger().info("==================================================");
